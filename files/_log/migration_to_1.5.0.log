@@ -1,0 +1,16 @@
+2026-04-23 18:36:14 [2@WIN-UVA7D7DBG1B]
+0 seconde for "GLPI Inventory plugin installation"
+2026-04-23 18:36:14 [2@WIN-UVA7D7DBG1B]
+0 seconde for "Clean data from old installation of the plugin"
+2026-04-23 18:36:14 [2@WIN-UVA7D7DBG1B]
+0 seconde for "Clean rules from old installation of the plugin"
+2026-04-23 18:36:20 [2@WIN-UVA7D7DBG1B]
+6 secondes for "Creation tables in database"
+2026-04-23 18:36:20 [2@WIN-UVA7D7DBG1B]
+0 seconde for "Creation of folders"
+2026-04-23 18:36:22 [2@WIN-UVA7D7DBG1B]
+2 secondes for "Initialize profiles"
+2026-04-23 18:36:23 [2@WIN-UVA7D7DBG1B]
+1 seconde for "Initialize configuration"
+2026-04-23 18:36:23 [2@WIN-UVA7D7DBG1B]
+0 seconde for "Initialize agent TASKS"

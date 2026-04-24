@@ -1,0 +1,68 @@
+2026-04-23 12:38:21 [@WIN-UVA7D7DBG1B]
+[login] 3: Connexion échouée de admin depuis l'IP 192.168.0.25
+2026-04-23 12:38:28 [@WIN-UVA7D7DBG1B]
+[login] 3: Connexion échouée de glpi_user depuis l'IP 192.168.0.25
+2026-04-23 12:40:22 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 12:40:58 [2@WIN-UVA7D7DBG1B]
+[login] 3: normal se connecte depuis l'IP 192.168.0.25
+2026-04-23 12:44:14 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.31
+2026-04-23 13:48:59 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 13:56:50 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.31
+2026-04-23 14:26:40 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 16:17:24 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 9] 3: Le plugin « GLPI Inventory » a été installé par glpi (2).
+2026-04-23 16:18:04 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 10] 3: Le plugin « GLPI Inventory » a été installé par glpi (2).
+2026-04-23 16:18:11 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 11] 3: Le plugin « GLPI Inventory » a été activé par glpi (2).
+2026-04-23 16:38:46 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 16:54:24 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 16] 3: Le plugin « GLPI Inventory » a été désactivé par glpi (2).
+2026-04-23 16:54:32 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 17] 3: Le plugin « GLPI Inventory » a été activé par glpi (2).
+2026-04-23 18:10:13 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 18] 3: Le plugin « GLPI Inventory » a été désactivé par glpi (2).
+2026-04-23 18:10:24 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 19] 3: Le plugin « GLPI Inventory » a été désinstallé par glpi (2).
+2026-04-23 18:13:32 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 20] 3: Le plugin « GLPI Inventory » a été installé par glpi (2).
+2026-04-23 18:16:38 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 21] 3: Le plugin « GLPI Inventory » a été activé par glpi (2).
+2026-04-23 18:31:41 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 22] 3: Le plugin « GLPI Inventory » a été désactivé par glpi (2).
+2026-04-23 18:31:53 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 23] 3: Le plugin « GLPI Inventory » a été désinstallé par glpi (2).
+2026-04-23 18:37:55 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 24] 3: Le plugin « GLPI Inventory » a été installé par glpi (2).
+2026-04-23 18:39:31 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 25] 3: Le plugin « GLPI Inventory » a été activé par glpi (2).
+2026-04-23 19:18:42 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 26] 3: Le plugin « GLPI Inventory » a été désactivé par glpi (2).
+2026-04-23 19:18:50 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 27] 3: Le plugin « GLPI Inventory » a été désinstallé par glpi (2).
+2026-04-23 19:19:17 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 28] 3: Le plugin « glpiinventory » a été nettoyé.
+2026-04-23 19:54:43 [@WIN-UVA7D7DBG1B]
+[login] 3: Connexion échouée de glpi depuis l'IP 192.168.0.25
+2026-04-23 19:54:56 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 19:58:18 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 20:16:21 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-23 21:13:52 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 34] 3: Le plugin « GLPI Inventory » a été installé par glpi (2).
+2026-04-23 21:14:11 [2@WIN-UVA7D7DBG1B]
+[setup] [Plugin 35] 3: Le plugin « GLPI Inventory » a été activé par glpi (2).
+2026-04-24 00:30:59 [@WIN-UVA7D7DBG1B]
+[login] 3: Connexion échouée de  depuis l'IP 192.168.0.25
+2026-04-24 00:31:53 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 192.168.0.25
+2026-04-24 05:23:51 [@WIN-UVA7D7DBG1B]
+[login] 3: glpi se connecte depuis l'IP 2001:863:224:6ee1:8cc6:720c:3e0b:4990

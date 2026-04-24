@@ -1,0 +1,1644 @@
+[2026-04-23 12:26:02] glpiphplog.WARNING: Test logger  
+[2026-04-23 12:28:54] glpiphplog.WARNING: Test logger  
+[2026-04-23 13:36:23] glpiphplog.WARNING: Test logger  
+[2026-04-23 13:36:25] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\GLPINetwork.php:88                             GLPINetwork::isServicesAvailable()
+  src\GLPINetwork.php:49                             GLPINetwork::showForConfig()
+  src\CommonGLPI.php:692                             GLPINetwork::displayTabContentForItem()
+  src\CommonGLPI.php:654                             CommonGLPI::displayStandardTab()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:45:05] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:45:13] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:277                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:128                       Glpi\Marketplace\View::discover()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:45:41] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:49:36] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:54:27] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:59:10] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 13:59:18] glpiphplog.WARNING: Test logger  
+[2026-04-23 14:26:54] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:22:04] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in C:\inetpub\wwwroot\glpi\plugins\inventory\setup.php at line 55
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:22:57] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in C:\inetpub\wwwroot\glpi\plugins\inventory\setup.php at line 55
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:23:03] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in C:\inetpub\wwwroot\glpi\plugins\inventory\setup.php at line 55
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:26:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:11] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:13] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:27] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:277                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:128                       Glpi\Marketplace\View::discover()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:36] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  ajax\marketplace.php:110                           Glpi\Marketplace\View::installed()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:43] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:44] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:45] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:45] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:48] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:277                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:128                       Glpi\Marketplace\View::discover()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:50] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:51] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:277                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:128                       Glpi\Marketplace\View::discover()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:41:53] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:42:17] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:42:18] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:44:01] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\plugin.php:43                                Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:44:09] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\plugin.php:43                                Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:44:27] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:44:28] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:50:31] glpiphplog.WARNING:   *** PHP User Warning (512): plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 1843
+  Backtrace :
+  src\Plugin.php:1843                                trigger_error()
+  src\Plugin.php:1881                                Plugin::getInfo()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:599                                 Plugin->getPluginInformation()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 15:50:33] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:15:02] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:15:02] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:15:02] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:15:03] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:15:03] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:17:24] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:17:24] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:04] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:04] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:11] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:21] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  ajax\marketplace.php:110                           Glpi\Marketplace\View::installed()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:22] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  ajax\marketplace.php:110                           Glpi\Marketplace\View::installed()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:22] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  ajax\marketplace.php:110                           Glpi\Marketplace\View::installed()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:22] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  ajax\marketplace.php:110                           Glpi\Marketplace\View::installed()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:18:22] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  ajax\marketplace.php:110                           Glpi\Marketplace\View::installed()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:27:11] glpiphplog.WARNING:   *** PHP Warning (2): Undefined array key "agent_to_delete" in C:\inetpub\wwwroot\glpi\plugins\glpiinventory\front\agentmodule.form.php at line 61
+  Backtrace :
+  public\index.php:82                                require()
+  
+[2026-04-23 16:27:11] glpiphplog.WARNING:   *** PHP Warning (2): Trying to access array offset on value of type null in C:\inetpub\wwwroot\glpi\plugins\glpiinventory\front\agentmodule.form.php at line 61
+  Backtrace :
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:10] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:10] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:10] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:11] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:25] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:25] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:35] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 16:54:35] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:08] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:08] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:08] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:09] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:09] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:13] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:13] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:25] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:10:25] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:13:32] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:13:32] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:38] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:38] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:55] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:55] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:55] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:55] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:16:55] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:37] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:37] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:37] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:37] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:37] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:41] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:41] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:54] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:31:54] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:35:53] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:35:53] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:35:53] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:35:54] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:35:54] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:04] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:04] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:04] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:04] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:04] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:07] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:08] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:08] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:08] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:36:08] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:37:56] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:37:56] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:39:31] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 18:39:31] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:37] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:38] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:38] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:38] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:38] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:42] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:42] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:50] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:18:50] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:10] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to load plugin "glpiinventory" information. in C:\inetpub\wwwroot\glpi\src\Plugin.php at line 654
+  Backtrace :
+  src\Plugin.php:654                                 trigger_error()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:12] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:12] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:12] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:12] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:17] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 19:19:17] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:10:02] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:11:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:329                            Toolbox::callCurl()
+  src\Marketplace\View.php:150                       GLPINetwork::isServicesAvailable()
+  src\Marketplace\View.php:219                       Glpi\Marketplace\View::checkRegistrationStatus()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:11:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:11:11] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:488                       Glpi\Marketplace\View::getButtons()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:11:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:11:11] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:896                       Glpi\Marketplace\Controller->getRequiredOffers()
+  src\Marketplace\View.php:541                       Glpi\Marketplace\View::getNetworkInformations()
+  src\Marketplace\View.php:354                       Glpi\Marketplace\View::getPluginCard()
+  src\Marketplace\View.php:254                       Glpi\Marketplace\View::displayList()
+  src\Marketplace\View.php:124                       Glpi\Marketplace\View::installed()
+  src\CommonGLPI.php:692                             Glpi\Marketplace\View::displayTabContentForItem()
+  ajax\common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:13:52] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:13:52] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:14:11] glpiphplog.WARNING:   *** PHP User Warning (512): Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate) in C:\inetpub\wwwroot\glpi\src\Toolbox.php at line 1601
+  Backtrace :
+  src\Toolbox.php:1601                               trigger_error()
+  src\GLPINetwork.php:346                            Toolbox::callCurl()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  
+[2026-04-23 21:14:11] glpiphplog.WARNING:   *** PHP User Warning (512): Unable to fetch offers information.
+Error message:Échec de connexion. Si vous utilisez un proxy, merci de le configurer. (SSL certificate problem: unable to get local issuer certificate)
+Response:
+ in C:\inetpub\wwwroot\glpi\src\GLPINetwork.php at line 367
+  Backtrace :
+  src\GLPINetwork.php:367                            trigger_error()
+  src\Marketplace\Controller.php:367                 GLPINetwork::getOffers()
+  src\Marketplace\View.php:660                       Glpi\Marketplace\Controller->getRequiredOffers()
+  ajax\marketplace.php:95                            Glpi\Marketplace\View::getButtons()
+  public\index.php:82                                require()
+  

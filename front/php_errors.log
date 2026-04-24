@@ -1,0 +1,10 @@
+[23-Apr-2026 15:41:11 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:41:43 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:41:45 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:41:50 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:42:17 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:44:01 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:44:09 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:44:27 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 15:50:31 UTC] PHP Warning:  plugin_version_inventory method must be defined! in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 1843
+[23-Apr-2026 19:19:10 UTC] PHP Warning:  Unable to load plugin "glpiinventory" information. in C:\inetpub\wwwroot\glpi\src\Plugin.php on line 654
